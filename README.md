@@ -30,7 +30,8 @@ O time faz, o diretor revisa, o conselho critica o conjunto, o produtor decide e
 ## Os comandos (`skills/`)
 | Comando | Para |
 |---|---|
-| `/pulpo-games:novo-jogo` | da ideia à ficha do jogo e ao protótipo |
+| `/pulpo-games:poc` | da ideia solta a uma prova jogável, para saber se é gostoso |
+| `/pulpo-games:novo-jogo` | da PoC aprovada à ficha do jogo e às primeiras missões |
 | `/pulpo-games:nova-missao` | missão nova ou revamp, do briefing à prévia |
 | `/pulpo-games:reuniao` | diretores acham conflitos, produtor decide |
 | `/pulpo-games:dificuldade` | medir e ajustar o "está fácil" ou "difícil" |
