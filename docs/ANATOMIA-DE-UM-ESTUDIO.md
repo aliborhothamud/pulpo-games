@@ -55,6 +55,7 @@ Três momentos são sempre do dono: **a ideia, o visual e se ficou bom de verdad
 | Na PULPO GAMES | Vídeo sem rosto | Edição | Carrossel |
 |---|---|---|---|
 | Aventura | roteiro e retenção | corte e ritmo | gancho e sequência |
+| Experiência | entende sem som, prende até o fim | clareza e ritmo de leitura | lê no celular e quer passar o slide |
 | História | texto da narração | o que a pessoa quis dizer | texto dos slides |
 | Personagem | boneco e apresentador | a pessoa gravada | rosto ou mascote |
 | Arte | estilo e tipografia | legenda e grafismo | identidade e layout |
@@ -64,7 +65,7 @@ Três momentos são sempre do dono: **a ideia, o visual e se ficou bom de verdad
 | Marketing | título, capa e legenda | título, capa e legenda | legenda e chamada |
 | Jogador simulado | medidor de ritmo e volume | conferência da transcrição | medidor de leitura no celular |
 
-Não copie as oito áreas. Comece com quatro (conteúdo, visual, técnica e revisor) e crie outra só quando um erro se repetir por falta de dono.
+Não copie as nove áreas. Comece com quatro (conteúdo, visual, técnica e revisor) e crie outra só quando um erro se repetir por falta de dono.
 
 ## 7. O que sabemos e o que não sabemos
 - **Visto na Capivara:** separar quem faz de quem revisa achou defeitos que o autor não relatou; simulado e gente discordam da dificuldade.

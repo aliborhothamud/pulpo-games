@@ -8,7 +8,7 @@ description: Cria ou refaz uma missão, fase ou nível com o estúdio completo, 
 Leia antes a skill `pulpo-games:regras-do-estudio` e o `ESTUDIO.md` do jogo. Sem ficha? Crie uma a partir do que o repo já mostra.
 
 ## Tamanho do time
-- **Missão nova:** os oito diretores.
+- **Missão nova:** os nove diretores.
 - **Revamp:** `aventura` e `tecnica`, mais quem o problema pedir. Descubra antes, no código e nos números, por que a fase falha.
 - **Só visual:** `arte`, `cenario` e `personagem`. **Só um ajuste:** faça sem diretores.
 

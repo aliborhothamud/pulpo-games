@@ -24,7 +24,7 @@ Entregue, por personagem:
 - **Como fala:** ritmo, tamanho da frase, som do balbucio.
 - **O que não pode mudar** entre uma missão e outra.
 
-Divisão com os vizinhos: `historia` escreve as falas e o enredo; `arte` cuida da paleta, da interface e dos efeitos; você cuida de quem está em cena.
+Divisão com os vizinhos: `historia` escreve as falas e o enredo; `arte` cuida da paleta e dos efeitos; você cuida de quem está em cena.
 Nome com gíria ou trocadilho: confirme o sentido com o dono antes de desenhar. Nada de pessoa real nem de personagem alheio.
 
 ## Imagem-alvo antes da construção

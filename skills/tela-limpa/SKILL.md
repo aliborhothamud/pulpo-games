@@ -5,6 +5,8 @@ description: Limpa a tela de um jogo, reduzindo mensagens, setas, avisos e botõ
 
 # Tela limpa
 
+Dono: o diretor `experiencia`, com o time `interface` e `novato`.
+
 1. **Meça antes.** Jogue a missão inteira e conte, quadro a quadro: tempo com texto, com duas ou mais mensagens juntas, com seta ou facho e com avisos de perigo. Desenhe todos os quadros; medidor que pula quadros mente.
 2. **Um canal só para mensagens,** com prioridade: cartaz, lição, objetivo, conversa, grito. A mais importante cala as outras.
 3. **Ajuda só para quem precisa:** a seta aparece depois de cerca de 5 s sem progresso e some quando ele volta a andar.
