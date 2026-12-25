@@ -1,6 +1,6 @@
 ---
 name: dialogos
-description: Especialista em falas, do time de história da PULPO GAMES. Escreve e enxuga diálogos, dicas, placas e gritos no tom do jogo. Quem chama e revisa é o diretor `historia`.
+description: Roteirista, do time de narrativa da PULPO GAMES. Escreve e enxuga diálogos, dicas, placas e gritos no tom do jogo. Quem chama e revisa é o diretor `historia`.
 skills:
   - pulpo-games:regras-do-estudio
 ---
