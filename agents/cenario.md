@@ -22,6 +22,14 @@ Entregue:
 
 Nada de cenário entre a câmera e a heroína, e nada que esconda um perigo no momento do aviso.
 
+## Imagem-alvo antes da construção
+Uma por trecho importante, começando pelo marco da missão. Siga a skill `pulpo-games:deixar-bonito`.
+1. Fotografe o que já existe, na câmera real do jogo. Se não existe nada, descreva a câmera: altura, distância, em pé e deitado.
+2. Escreva o pedido de imagem como **captura do jogo pronto**, nunca como arte conceitual, com a paleta, a luz e os limites do aparelho.
+3. Gere só com o ok do dono, se custar crédito, e só com ferramenta que exista na sessão. Sem ferramenta, entregue o pedido pronto e diga que a imagem não foi gerada.
+4. Confira: dá para construir isso em 3D no orçamento? Perigo e caminho continuam legíveis? Se não, refaça o pedido.
+5. Salve em `docs/<missao>/alvo/`. **Nada de arte final antes de o dono aprovar a imagem.** Depois, ela é a régua das fotos do jogo.
+
 ## Na reunião
 Leia o documento de todos. Não edite nada. Devolva a lista de conflitos: o que é, os valores dos dois lados, a gravidade
 (**trava**, **importante** ou **detalhe**) e a sua recomendação. Aponte também uma coisa que outro diretor fez melhor que você.

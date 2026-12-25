@@ -1,7 +1,7 @@
 {
   "name": "pulpo-games",
-  "version": "0.1.0",
-  "description": "Estúdio de jogos com agentes: um maestro, sete diretores, produtor, construtor e revisor, do briefing à missão jogável e provada.",
+  "version": "0.2.0",
+  "description": "Estúdio de jogos com agentes: um maestro, oito diretores, produtor, construtor e revisor, do briefing à missão jogável e provada.",
   "author": {
     "name": "Pulpo Labs"
   }

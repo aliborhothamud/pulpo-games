@@ -14,8 +14,8 @@ Até cerca de 1.500 palavras, concretas. Não use git, não edite código, não 
 
 Entregue:
 - **Identidade em uma frase** e paleta em hex, com função para cada cor: heroína, perigo, prêmio, caminho. Uma cor, um significado.
-- **Personagens** em peças com medidas em metros, silhueta que se reconhece a 15 m, rosto e um acessório icônico.
-- **Poses e curvas** de cada animação, inclusive o aviso antes do golpe.
+- **Unidade:** o que faz cenário (do `cenario`) e elenco (do `personagem`) parecerem o mesmo jogo. Você aprova as imagens-alvo dos dois antes de o dono ver.
+- **Curvas de animação:** peso, antecipação e exagero, iguais para todo o elenco.
 - **Efeitos** com duração e quantidade, e o que é cortado em aparelho fraco.
 - **Interface:** botões, placar e telas em pé e deitado. A heroína nunca fica atrás de um botão ou de um texto.
 

@@ -7,7 +7,7 @@ description: Sobe a qualidade visual de um jogo 3D com imagem-alvo, luz, paleta,
 
 Só comece quando a missão já diverte em blocos cinza.
 
-1. **Trave o visual antes de codar.** Tire foto do jogo na câmera real e gere, a partir dela, uma **imagem-alvo** da mesma cena, como se fosse captura do jogo pronto. O dono aprova a imagem. Gerar imagem pode custar crédito: peça o ok.
+1. **Trave o visual antes de codar.** Tire foto do jogo na câmera real e gere, a partir dela, uma **imagem-alvo** da mesma cena, como se fosse captura do jogo pronto. `cenario` cuida dos lugares, `personagem` do elenco, e `arte` confere se combinam. O dono aprova a imagem. Gerar imagem pode custar crédito: peça o ok.
 2. **Faça uma cena só até o fim.** Escolha os 15 segundos mais importantes. Só espalhe o estilo depois que ela passar.
 3. **Siga a ordem do que mais aparece:** luz e céu, paleta e contraste, silhueta da heroína e dos inimigos, chão e bordas, efeitos, enfeites. Mais objeto na cena não deixa o jogo melhor.
 4. **Escolha a origem de cada peça:**

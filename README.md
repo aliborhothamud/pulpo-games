@@ -7,7 +7,7 @@ Nasceu da produção da *Capivara do Djanho*, jogo 3D de seis missões.
 | Agente | Faz |
 |---|---|
 | `maestro` | fala com você e conduz o resto |
-| `aventura` `historia` `arte` `cenario` `som` `tecnica` `marketing` | os sete diretores: criam em paralelo e criticam uns aos outros |
+| `aventura` `historia` `personagem` `arte` `cenario` `som` `tecnica` `marketing` | os oito diretores: criam em paralelo e criticam uns aos outros |
 | `produtor` | resolve os conflitos e escreve o plano |
 | `construtor` | programa o plano aprovado, com provas |
 | `revisor` | não fez nada e não acredita em ninguém |
