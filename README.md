@@ -9,8 +9,21 @@ Nasceu da produção da *Capivara do Djanho*, jogo 3D de seis missões.
 | `maestro` | fala com você e conduz o resto |
 | `aventura` `historia` `personagem` `arte` `cenario` `som` `tecnica` `marketing` | os oito diretores: criam em paralelo e criticam uns aos outros |
 | `produtor` | resolve os conflitos e escreve o plano |
-| `construtor` | programa o plano aprovado, com provas |
 | `revisor` | não fez nada e não acredita em ninguém |
+
+### Os times
+| Diretor | Time |
+|---|---|
+| `aventura` | `fases`, `inimigos` |
+| `historia` | `dialogos` |
+| `personagem` | `modelista`, `animador` |
+| `cenario` | `cenografo` |
+| `arte` | `efeitos-visuais`, `interface` |
+| `som` | `compositor`, `sonoplasta` |
+| `tecnica` | `construtor`, `desempenho` |
+| `marketing` | `clipes` |
+
+O time faz, o diretor revisa, o conselho critica o conjunto, o produtor decide e o dono aprova.
 
 ## Os comandos (`skills/`)
 | Comando | Para |

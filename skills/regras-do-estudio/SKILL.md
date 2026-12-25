@@ -21,7 +21,7 @@ Cada regra nasceu de um erro num jogo de verdade. Os números são pontos de par
 9. **Diretores criam sem ver os outros;** a reunião acha os conflitos; o produtor decide.
 10. **Nada é programado antes de o dono aprovar o roteiro.**
 11. **Um dono por arquivo.** Equipes em paralelo usam cópias de trabalho separadas.
-12. **Quem fez não se revisa.**
+12. **Quem fez não se revisa.** São duas camadas: o diretor revisa o próprio time, e o conselho revisa o conjunto. O produtor decide e o dono tem a última palavra.
 13. **Jogável com blocos cinza antes da arte.** Diversão primeiro.
 
 - **Processo tem teto.** Reunião e documento existem para o jogo melhorar. Se dá para testar jogando hoje, teste em vez de escrever mais um documento.

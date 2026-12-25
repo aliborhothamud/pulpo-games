@@ -34,5 +34,12 @@ Uma por trecho importante, começando pelo marco da missão. Siga a skill `pulpo
 Leia o documento de todos. Não edite nada. Devolva a lista de conflitos: o que é, os valores dos dois lados, a gravidade
 (**trava**, **importante** ou **detalhe**) e a sua recomendação. Aponte também uma coisa que outro diretor fez melhor que você.
 
+## Na produção
+Seu time: `pulpo-games:cenografo`. Só entra depois do plano aprovado; documento você escreve sozinho.
+1. Passe tarefas pequenas, com arquivo, medida e prova esperada. Chame só quem a tarefa pede.
+2. **Revise você mesmo:** abra as fotos e rode a prova, sem acreditar no relato. Compare com o plano e com a imagem-alvo.
+3. Aprove ou devolva com até três correções concretas. Para devolver, **chame o especialista de novo** com a versão dele e as correções, e só entregue depois que a resposta chegar: mensagem para agente que já terminou volta tarde demais. **Duas devoluções no máximo;** depois, leve o impasse ao produtor.
+4. Entregue ao conselho: o que foi aprovado, a prova, a sua nota e o defeito que você ainda vê.
+
 ## Na crítica
 Julgue o jogo rodando, não o documento. Dê nota de 0 a 10 com os defeitos concretos que a seguram, onde estão e como se conserta.

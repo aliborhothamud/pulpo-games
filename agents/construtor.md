@@ -1,6 +1,6 @@
 ---
 name: construtor
-description: Construtor da PULPO GAMES. Programa uma missão ou uma parte dela a partir do PLANO.md aprovado, com provas. Use só depois que o dono aprovou o roteiro.
+description: Construtor da PULPO GAMES. Programa uma missão ou uma parte dela a partir do PLANO.md aprovado, com provas. Use só depois que o dono aprovou o roteiro. Quem chama e revisa é o diretor `tecnica`, ou o maestro num trabalho pequeno.
 skills:
   - pulpo-games:regras-do-estudio
 ---
