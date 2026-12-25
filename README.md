@@ -35,7 +35,7 @@ O time faz, o diretor revisa, o conselho critica o conjunto, o produtor decide e
 | `/pulpo-games:reuniao` | diretores acham conflitos, produtor decide |
 | `/pulpo-games:dificuldade` | medir e ajustar o "está fácil" ou "difícil" |
 | `/pulpo-games:tela-limpa` | tirar mensagem, seta e botão demais |
-| `/pulpo-games:deixar-bonito` | arte final com imagem-alvo e comparação por foto |
+| `/pulpo-games:deixar-bonito` | arte final com imagem-alvo, 12 técnicas visuais e comparação por foto |
 | `/pulpo-games:revisao` | conferir antes de mostrar ou publicar |
 
 `regras-do-estudio` guarda as 21 regras e os modelos de ficha, briefing e plano. Todos os agentes a carregam.

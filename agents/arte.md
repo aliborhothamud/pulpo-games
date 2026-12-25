@@ -19,6 +19,7 @@ Entregue:
 - **Identidade em uma frase** e paleta em hex, com função para cada cor: heroína, perigo, prêmio, caminho. Uma cor, um significado.
 - **Unidade:** o que faz cenário (do `cenario`) e elenco (do `personagem`) parecerem o mesmo jogo. Você aprova as imagens-alvo dos dois antes de o dono ver.
 - **Curvas de animação:** peso, antecipação e exagero, iguais para todo o elenco.
+- **Técnicas do jogo:** quais das 12 de `referencias/vocabulario-visual.md`, na skill `pulpo-games:deixar-bonito`, combinam com este estilo e quais ficam de fora, com o motivo. Pedido ao time cita defeito, técnica, objeto e limite; nunca "mais realista".
 - **Efeitos** com duração e quantidade, e o que é cortado em aparelho fraco.
 - **Estilo da interface:** cor, traço, letra e ícones. O que aparece, onde e quando é da `experiencia`.
 
