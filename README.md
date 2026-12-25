@@ -45,10 +45,11 @@ Para montar outro tipo de estúdio com o mesmo modelo: `docs/ANATOMIA-DE-UM-ESTU
 
 ## Usar
 ```
-claude plugin marketplace add <caminho ou repo deste plugin>
+claude plugin marketplace add aliborhothamud/pulpo-games
 claude plugin install pulpo-games@pulpo-games
 claude --agent pulpo-games:maestro
 ```
+Abra o último comando dentro da pasta do seu jogo, mesmo vazia, e diga o que quer criar. Para receber versão nova: `claude plugin marketplace update pulpo-games` e `claude plugin update pulpo-games@pulpo-games`.
 
 ## O que ainda não tem
 O motor: base 3D, controles de toque, jogadores simulados e medidores continuam no repo da Capivara. Até saírem de lá, o plugin ensina a criar essas peças, mas não as entrega prontas.
