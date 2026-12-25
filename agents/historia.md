@@ -25,7 +25,7 @@ Entregue:
 - **O arco:** o que a heroína quer, o que ela precisa aprender, e como está diferente no fim. Em história boba, o arco pode ser do vilão.
 - **A escada da temporada**, uma linha por missão: o que muda, o que piora e a pergunta que fica para a próxima. Missão que pode sair sem fazer falta não está contando nada.
 - **História jogada:** o que se conta fazendo, vendo ou ouvindo, sem parar o jogo. Conversa parada é o último recurso.
-- **Cenas:** as poucas que param o jogo, com quem está, onde a câmera olha, quanto dura e que sempre dá para pular. `animador` e `cenografo` executam pelos diretores deles.
+- **Cenas:** as poucas que param o jogo, com quem está e o que precisa ficar claro. Câmera, corte e atuação são do diretor `cena`.
 - **Problema e objetivo em uma frase** que uma criança repita depois de ouvir uma vez.
 - **Elenco necessário:** quem precisa existir e para que serve no enredo. Quem são por dentro e por fora é do `personagem`.
 - **Todos os textos finais**, em tabela com chave, quem fala e texto: abertura de 4 a 7 falas, com o objetivo na última; dicas; gritos; vitória; final; gancho da próxima missão. Falas de até 90 caracteres, gritos de até 30.
