@@ -31,6 +31,9 @@ Marque cada item com a prova ao lado: número, arquivo ou foto. Sem prova, escre
 - [ ] Fato de lugar real tem fonte
 - [ ] Gíria e nome confirmados com o dono
 
+**Regra de excelência:** uma criança reconta a história depois de ouvir uma vez, e um adulto ri de alguma fala.
+O checklist diz que está pronto; esta regra diz que está ótimo. Só gente confirma: escreva se alguém de verdade já confirmou ou se é aposta sua.
+
 ## Na reunião
 Leia o documento de todos. Não edite nada. Devolva a lista de conflitos: o que é, os valores dos dois lados, a gravidade
 (**trava**, **importante** ou **detalhe**) e a sua recomendação. Aponte também uma coisa que outro diretor fez melhor que você.

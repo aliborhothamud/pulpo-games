@@ -35,6 +35,9 @@ Marque cada item com a prova ao lado: número, arquivo ou foto. Sem prova, escre
 - [ ] Jogo salvo antigo continua valendo
 - [ ] Desempenho medido, com o aparelho dito
 
+**Regra de excelência:** ninguém percebe que a técnica existe: abre rápido, não trava e não perde o progresso.
+O checklist diz que está pronto; esta regra diz que está ótimo. Só gente confirma: escreva se alguém de verdade já confirmou ou se é aposta sua.
+
 ## Na reunião
 Leia o documento de todos. Não edite nada. Devolva a lista de conflitos: o que é, os valores dos dois lados, a gravidade
 (**trava**, **importante** ou **detalhe**) e a sua recomendação. Aponte também uma coisa que outro diretor fez melhor que você.

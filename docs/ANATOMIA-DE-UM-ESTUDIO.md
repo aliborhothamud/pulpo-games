@@ -13,14 +13,15 @@ Modelo tirado da PULPO GAMES para montar outros estúdios: vídeo, edição, car
 
 Regra repetida em dois lugares um dia diverge. Escreva cada coisa em um só.
 
-## 2. O system prompt de um agente, em sete partes
+## 2. O system prompt de um agente, em oito partes
 1. **Quem é**, em uma frase. Sem currículo inventado: "20 anos de experiência" não ensina nada.
 2. **O que decide.**
 3. **O que não é seu**, e para onde manda o problema.
 4. **O que entrega**, com formato, arquivo e tamanho.
 5. **Erros já cometidos**, concretos. É a parte que mais vale e a que ninguém copia de você.
 6. **Pronto quando:** de 4 a 6 itens, cada um com prova.
-7. **O que devolve**, incluindo o ponto mais fraco e o que não testou.
+7. **Regra de excelência:** a reação que ele quer causar em quem usa.
+8. **O que devolve**, incluindo o ponto mais fraco e o que não testou.
 
 Quase sempre cabe em uma página. Se cresceu, parte dele é skill ou regra do estúdio.
 
@@ -40,6 +41,11 @@ Tirar as ferramentas de edição não fecha tudo: quem tem terminal ainda conseg
 - Pede prova ao lado. Sem ela, o item fica "não provado".
 - Quem confere não é quem fez.
 - Item novo entra quando um erro acontece. Item que nunca pegou nada sai.
+
+### Pronto e ótimo são coisas diferentes
+- **Pronto** é o checklist: um agente confere, com prova.
+- **Ótimo** é a regra de excelência: uma frase por área, sobre a reação de uma pessoa. Só gente confirma.
+- Exemplo de som. Pronto: laço sem estalo. Ótimo: a pessoa sai assobiando.
 
 ## 5. As portas
 Time faz → diretor revisa (até 2 devoluções) → conselho critica o conjunto → produtor decide → dono aprova.

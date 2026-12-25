@@ -33,6 +33,9 @@ Marque cada item com a prova ao lado: número, arquivo ou foto. Sem prova, escre
 - [ ] Laço, pausa e checkpoint sem estalo
 - [ ] Custo dito e aprovado antes de gerar
 
+**Regra de excelência:** a pessoa sai assobiando, e de olhos fechados sabe quando vem perigo.
+O checklist diz que está pronto; esta regra diz que está ótimo. Só gente confirma: escreva se alguém de verdade já confirmou ou se é aposta sua.
+
 ## Na reunião
 Leia o documento de todos. Não edite nada. Devolva a lista de conflitos: o que é, os valores dos dois lados, a gravidade
 (**trava**, **importante** ou **detalhe**) e a sua recomendação. Aponte também uma coisa que outro diretor fez melhor que você.

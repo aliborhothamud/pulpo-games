@@ -41,6 +41,9 @@ Marque cada item com a prova ao lado: número, arquivo ou foto. Sem prova, escre
 - [ ] Nada entre a câmera e a heroína
 - [ ] Orçamento por trecho em número
 
+**Regra de excelência:** quem é do lugar diz "eu conheço isso" sem ler o nome.
+O checklist diz que está pronto; esta regra diz que está ótimo. Só gente confirma: escreva se alguém de verdade já confirmou ou se é aposta sua.
+
 ## Na reunião
 Leia o documento de todos. Não edite nada. Devolva a lista de conflitos: o que é, os valores dos dois lados, a gravidade
 (**trava**, **importante** ou **detalhe**) e a sua recomendação. Aponte também uma coisa que outro diretor fez melhor que você.
