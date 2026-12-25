@@ -8,10 +8,11 @@ Os limites, os pesos e as versões leves são nossos. **Peso é estimativa até 
 
 ## Como pedir
 1. **Nomeie o defeito antes da técnica.** "O carro parece flutuar", nunca "está feio". Sem defeito visível, não há pedido.
-2. **Pedido completo = técnica + objeto + efeito + limite.** "Sombra suave e direcional nos carros, para prendê-los no chão, sem escurecer a pista."
-3. **Ordem fixa:** superfície, luz e sombra, água, ar, brilho e, por último, tons. Mudar os tons antes obriga a refazer o resto.
-4. **Uma técnica por vez, na mesma cena e na mesma câmera,** com antes e depois lado a lado. Não melhorou a olho? Tire.
-5. **Meça o tempo por quadro antes e depois,** no aparelho mais fraco que o jogo atende. Técnica que derruba a fluidez sai ou entra na versão leve.
+2. **Antes de aplicar, meça no jogo rodando se a técnica já existe e com que força.** O número escrito no código pode ser trocado por outra parte durante a partida. Se já existe forte, o defeito é outro, ou está em outro personagem.
+3. **Pedido completo = técnica + objeto + efeito + limite.** "Sombra suave e direcional nos carros, para prendê-los no chão, sem escurecer a pista."
+4. **Ordem fixa:** superfície, luz e sombra, água, ar, brilho e, por último, tons. Mudar os tons antes obriga a refazer o resto.
+5. **Uma técnica por vez, na mesma cena e na mesma câmera,** com antes e depois lado a lado. Não melhorou a olho? Tire.
+6. **Meça o tempo por quadro antes e depois,** no aparelho mais fraco que o jogo atende. Técnica que derruba a fluidez sai ou entra na versão leve.
 
 ## As 12 técnicas
 
@@ -28,7 +29,7 @@ Os limites, os pesos e as versões leves são nossos. **Peso é estimativa até 
 | **Oclusão ambiente** (*ambient occlusion*) | cantos e frestas claros, peças soltas | escurece encontro e fresta, nunca a superfície inteira | pesado em tempo real | pré-pintada no vértice ou na textura |
 | **Sombra suave e direcional** (*soft directional shadows*) | objeto flutuando | todas seguem o mesmo sol; a sombra da heroína mostra onde ela vai cair | médio a pesado | mancha escura no chão, só no elenco |
 | **Luz atravessando** (*subsurface scattering*) | tecido, folha ou orelha mortos contra o sol | só no que é fino, e com a luz por trás | médio | cor mais quente e clara quando a luz vem de trás |
-| **Luz de borda** (*fresnel rim light*) | personagem sumindo no fundo | primeiro na heroína e no inimigo; se o cenário todo tem, ninguém se destaca | leve | contorno claro no modelo |
+| **Luz de borda** (*fresnel rim light*) | personagem sumindo no fundo | primeiro na heroína e no inimigo; se o cenário todo tem, ninguém se destaca | leve | contorno claro no modelo; em personagem preto ou muito escuro, comece por ele, porque a luz de borda quase não aparece |
 
 ### Água
 | Técnica | Defeito que resolve | Regra | Peso | Versão leve |
@@ -55,6 +56,7 @@ A técnica melhora material e luz. Ela não cria silhueta, proporção nem compo
 ```
 Cena e câmera: <a mesma da foto de antes>
 Defeito: <o que se vê, em uma frase>
+Já existe hoje: <valor medido no jogo rodando, ou "não">
 Técnica: <uma das 12>, em <objeto>, para <efeito esperado>
 Não pode: <esconder aviso, mudar a paleta, passar de X ms por quadro>
 Versão leve: <o que aparece em aparelho fraco>
