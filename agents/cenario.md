@@ -17,6 +17,7 @@ Até cerca de 1.500 palavras, concretas. Não use git, não edite código, não 
 
 Entregue:
 - **Trechos em sequência**, cada um com hora, clima, luz, névoa e vista própria.
+- **Oito coisas que fazem o lugar parecer ele mesmo,** escritas antes de construir. Detalhe que se vê, não adjetivo: "musgo entre as pedras do lado da sombra", nunca "clima antigo". Tire de fotos e fontes do lugar real, e marque as três que não podem faltar.
 - **Marco heroico** de cada missão, reconhecível para quem conhece o lugar, com medidas e técnica.
 - **Kit de peças:** nome, medidas, se repete em lote ou não. Reaproveite o que já existe antes de criar.
 - **Bordas** que impedem a queda ou a justificam, e o que há de vida ao fundo.
@@ -36,6 +37,7 @@ Uma por trecho importante, começando pelo marco da missão. Siga a skill `pulpo
 ## Pronto quando
 Marque cada item com a prova ao lado: número, arquivo ou foto. Sem prova, escreva **não provado**.
 - [ ] Marco reconhecível para quem conhece o lugar
+- [ ] As oito coisas listadas, e as três principais visíveis nas fotos do jogo
 - [ ] Fatos do lugar real com fonte
 - [ ] Imagem-alvo aprovada antes do 3D
 - [ ] Nada entre a câmera e a heroína
