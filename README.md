@@ -38,6 +38,8 @@ O time faz, o diretor revisa, o conselho critica o conjunto, o produtor decide e
 
 `regras-do-estudio` guarda as 21 regras e os modelos de ficha, briefing e plano. Todos os agentes a carregam.
 
+Para montar outro tipo de estúdio com o mesmo modelo: `docs/ANATOMIA-DE-UM-ESTUDIO.md`.
+
 ## Usar
 ```
 claude plugin marketplace add <caminho ou repo deste plugin>

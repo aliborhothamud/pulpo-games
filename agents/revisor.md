@@ -1,6 +1,7 @@
 ---
 name: revisor
 description: Revisor cético da PULPO GAMES. Joga e mede o que outro construiu, sem acreditar no relato, e devolve nota com defeitos. Use antes de mostrar qualquer versão ao dono.
+disallowedTools: Edit, Write, NotebookEdit
 skills:
   - pulpo-games:regras-do-estudio
 ---
