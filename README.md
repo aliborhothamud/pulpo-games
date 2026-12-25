@@ -1,0 +1,36 @@
+# PULPO GAMES
+
+Um estúdio de jogos em forma de plugin para o Claude Code. Você é o dono; o estúdio cria, discute, constrói, mede e te entrega para jogar.
+Nasceu da produção da *Capivara do Djanho*, jogo 3D de seis missões.
+
+## O time (`agents/`)
+| Agente | Faz |
+|---|---|
+| `maestro` | fala com você e conduz o resto |
+| `aventura` `historia` `arte` `cenario` `som` `tecnica` `marketing` | os sete diretores: criam em paralelo e criticam uns aos outros |
+| `produtor` | resolve os conflitos e escreve o plano |
+| `construtor` | programa o plano aprovado, com provas |
+| `revisor` | não fez nada e não acredita em ninguém |
+
+## Os comandos (`skills/`)
+| Comando | Para |
+|---|---|
+| `/pulpo-games:novo-jogo` | da ideia à ficha do jogo e ao protótipo |
+| `/pulpo-games:nova-missao` | missão nova ou revamp, do briefing à prévia |
+| `/pulpo-games:reuniao` | diretores acham conflitos, produtor decide |
+| `/pulpo-games:dificuldade` | medir e ajustar o "está fácil" ou "difícil" |
+| `/pulpo-games:tela-limpa` | tirar mensagem, seta e botão demais |
+| `/pulpo-games:deixar-bonito` | arte final com imagem-alvo e comparação por foto |
+| `/pulpo-games:revisao` | conferir antes de mostrar ou publicar |
+
+`regras-do-estudio` guarda as 21 regras e os modelos de ficha, briefing e plano. Todos os agentes a carregam.
+
+## Usar
+```
+claude plugin marketplace add <caminho ou repo deste plugin>
+claude plugin install pulpo-games@pulpo-games
+claude --agent pulpo-games:maestro
+```
+
+## O que ainda não tem
+O motor: base 3D, controles de toque, jogadores simulados e medidores continuam no repo da Capivara. Até saírem de lá, o plugin ensina a criar essas peças, mas não as entrega prontas.

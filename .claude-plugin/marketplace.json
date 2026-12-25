@@ -1,0 +1,13 @@
+{
+  "name": "pulpo-games",
+  "owner": {
+    "name": "Pulpo Labs"
+  },
+  "plugins": [
+    {
+      "name": "pulpo-games",
+      "source": "./",
+      "description": "Estúdio de jogos com agentes: um maestro, sete diretores, produtor, construtor e revisor, do briefing à missão jogável e provada."
+    }
+  ]
+}
