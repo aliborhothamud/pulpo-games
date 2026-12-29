@@ -55,3 +55,8 @@ Abra o último comando dentro da pasta do seu jogo, mesmo vazia, e diga o que qu
 
 ## O que ainda não tem
 O motor: base 3D, controles de toque, jogadores simulados e medidores continuam no repo da Capivara. Até saírem de lá, o plugin ensina a criar essas peças, mas não as entrega prontas.
+
+## Licença
+[MIT](LICENSE): use, mude e distribua à vontade, mantendo o aviso de direitos autorais. Vale para os textos e o código deste repositório.
+
+A licença não cobre a marca: o nome Pulpo, o polvo, a *Capivara do Djanho* e os seus personagens, imagens e vídeos continuam reservados.
