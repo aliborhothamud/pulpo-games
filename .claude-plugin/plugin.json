@@ -2,7 +2,7 @@
   "name": "pulpo-games",
   "version": "0.10.0",
   "description": "Estúdio de jogos com agentes: um maestro, dez diretores com os seus times, produtor e revisor, do briefing à missão jogável e provada.",
-  "license": "MIT",
+  "license": "LicenseRef-MIT-Commons-Clause",
   "author": {
     "name": "Pulpo Labs"
   }

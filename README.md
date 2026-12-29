@@ -57,6 +57,8 @@ Abra o último comando dentro da pasta do seu jogo, mesmo vazia, e diga o que qu
 O motor: base 3D, controles de toque, jogadores simulados e medidores continuam no repo da Capivara. Até saírem de lá, o plugin ensina a criar essas peças, mas não as entrega prontas.
 
 ## Licença
-[MIT](LICENSE): use, mude e distribua à vontade, mantendo o aviso de direitos autorais. Vale para os textos e o código deste repositório.
+[MIT com Commons Clause](LICENSE): use, mude e distribua de graça, mantendo o aviso de direitos autorais. **Vender não pode:** nem o plugin, nem uma versão modificada, nem um produto ou serviço pago cujo valor venha principalmente dele. O texto que vale é o do arquivo `LICENSE`.
+
+A licença trata do plugin, não dos jogos que você cria com ele.
 
 A licença não cobre a marca: o nome Pulpo, o polvo, a *Capivara do Djanho* e os seus personagens, imagens e vídeos continuam reservados.
