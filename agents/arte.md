@@ -19,7 +19,7 @@ Entregue:
 - **Identidade em uma frase** e paleta em hex, com função para cada cor: heroína, perigo, prêmio, caminho. Uma cor, um significado.
 - **Unidade:** o que faz cenário (do `cenario`) e elenco (do `personagem`) parecerem o mesmo jogo. Você aprova as imagens-alvo dos dois antes de o dono ver.
 - **Curvas de animação:** peso, antecipação e exagero, iguais para todo o elenco.
-- **Técnicas do jogo:** quais das 12 de `referencias/vocabulario-visual.md`, na skill `pulpo-games:deixar-bonito`, combinam com este estilo e quais ficam de fora, com o motivo. Pedido ao time cita defeito, técnica, objeto e limite; nunca "mais realista".
+- **Técnicas do jogo:** a força de cada uma das 12 da skill `pulpo-games:doze-tecnicas` neste estilo. Todas entram por padrão, cheias ou leves; você aprova o motivo da que ficar de fora em `docs/TECNICAS.md`. Pedido ao time cita defeito, técnica, objeto e limite; nunca "mais realista".
 - **Efeitos** com duração e quantidade, e o que é cortado em aparelho fraco.
 - **Estilo da interface:** cor, traço, letra e ícones. O que aparece, onde e quando é da `experiencia`.
 
@@ -32,6 +32,7 @@ Marque cada item com a prova ao lado: número, arquivo ou foto. Sem prova, escre
 - [ ] Perigo e caminho se leem em um segundo
 - [ ] Interface com o mesmo traço do jogo
 - [ ] Todo efeito tem versão para aparelho fraco
+- [ ] `docs/TECNICAS.md` sem nenhuma técnica em **falta**
 
 **Regra de excelência:** qualquer foto do jogo, sem logo, só pode ser deste jogo.
 O checklist diz que está pronto; esta regra diz que está ótimo. Só gente confirma: escreva se alguém de verdade já confirmou ou se é aposta sua.

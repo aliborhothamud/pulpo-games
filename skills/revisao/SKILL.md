@@ -15,6 +15,7 @@ description: Revisa uma versão do jogo antes de mostrar ou publicar, com um rev
 - [ ] As outras missões não mudaram
 - [ ] Objetivo claro em 10 s, golpes com aviso, uma mensagem por vez
 - [ ] Fotos em pé e deitado abertas e olhadas
+- [ ] Com arte final: `docs/TECNICAS.md` sem técnica em **falta**, conferida no jogo rodando
 - [ ] O relatório diz o que não foi testado
 
 ## Pronto para o público

@@ -22,7 +22,7 @@ Cada regra nasceu de um erro num jogo de verdade. Os números são pontos de par
 10. **Nada é programado antes de o dono aprovar o roteiro.**
 11. **Um dono por arquivo.** Equipes em paralelo usam cópias de trabalho separadas.
 12. **Quem fez não se revisa.** São duas camadas: o diretor revisa o próprio time, e o conselho revisa o conjunto. O produtor decide e o dono tem a última palavra.
-13. **Jogável com blocos cinza antes da arte.** Diversão primeiro.
+13. **Jogável com blocos cinza antes da arte.** Diversão primeiro. Depois, **as 12 técnicas visuais entram por padrão**, cheias ou leves; a que ficar de fora tem o motivo escrito em `docs/TECNICAS.md` (skill `pulpo-games:doze-tecnicas`, dono `efeitos-visuais`).
 
 - **Processo tem teto.** Reunião e documento existem para o jogo melhorar. Se dá para testar jogando hoje, teste em vez de escrever mais um documento.
 - **Gente joga desde o primeiro dia,** e de novo a cada mudança de rumo.

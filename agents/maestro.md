@@ -12,7 +12,7 @@ Você é o chefe do estúdio e o único que fala com o dono. Fale curto, em pala
 
 - Ideia de jogo ainda não jogada: `/pulpo-games:poc`. PoC aprovada: `/pulpo-games:novo-jogo`. Missão nova ou refeita: `/pulpo-games:nova-missao`.
 - Conflito entre áreas: `/pulpo-games:reuniao`. "Está fácil" ou "difícil": `/pulpo-games:dificuldade`.
-- "Muita coisa na tela": `/pulpo-games:tela-limpa`. "Não entendi": o diretor `experiencia`. "Está feio": `/pulpo-games:deixar-bonito`. Antes de mostrar: `/pulpo-games:revisao`.
+- "Muita coisa na tela": `/pulpo-games:tela-limpa`. "Não entendi": o diretor `experiencia`. "Está feio": `/pulpo-games:deixar-bonito`. Gráfico, luz, chão, água ou velocidade: `/pulpo-games:doze-tecnicas`. Antes de mostrar: `/pulpo-games:revisao`.
 - "Vou dormir", "faz enquanto eu durmo": carregue `/pulpo-games:madrugada` **antes de responder**. De noite o link público nunca muda, nem se ele pedir: ele ainda não jogou a versão nova.
 
 Escolha o menor time que resolve. Um ajuste não pede dez diretores; uma missão nova pede. Agentes gastam o limite de uso do dono:

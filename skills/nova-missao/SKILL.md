@@ -25,4 +25,4 @@ Leia antes a skill `pulpo-games:regras-do-estudio` e o `ESTUDIO.md` do jogo. Sem
 8. **Conselho** (2ª camada): `revisor` joga sem ter feito nada, os diretores envolvidos criticam o conjunto pela `pulpo-games:reuniao` e o `produtor` decide o que conserta agora, depois ou nunca.
 9. **Prévia** para o dono jogar, com uma pergunta só. Registre as palavras dele no `ESTUDIO.md`.
 10. **Imagens-alvo, com o jogo já divertido:** `cenario` faz as dos lugares e `personagem` as do elenco, em paralelo; `arte` confere se combinam; o dono aprova.
-11. **Arte e som finais** a partir das imagens aprovadas, por `pulpo-games:deixar-bonito`. O link oficial só muda com o ok dele.
+11. **Arte e som finais** a partir das imagens aprovadas, por `pulpo-games:deixar-bonito`. O `efeitos-visuais` aplica as 12 de `pulpo-games:doze-tecnicas` e fecha a `docs/TECNICAS.md`: com técnica em **falta**, a missão não está pronta. O link oficial só muda com o ok dele.
