@@ -14,7 +14,7 @@ Só comece quando a missão já diverte em blocos cinza.
 5. **Escolha a origem de cada peça:**
    - **Código:** cenário, efeitos e peças repetidas. Leve e no mesmo estilo.
    - **Blender por script:** heroína, chefe e marco da missão, quando a forma em código não basta. Exporte em `.glb`.
-   - **Gerador de modelo 3D:** só com licença que permita o uso e depois da inspeção abaixo.
+   - **Gerador de modelo 3D:** só com licença que permita o uso, conferida pela `pulpo-games:ferramentas-de-criacao`, e depois da inspeção abaixo.
 6. **Inspecione todo modelo antes de entrar:** escala, orientação, ponto de apoio, número de triângulos, materiais e estilo ao lado da heroína. Modelo solto de estilos diferentes piora o conjunto.
 7. **Compare por foto, em rodadas:** jogo e imagem-alvo lado a lado, com um agente que não fez a arte. Ele aponta as três maiores diferenças; conserte e repita. Até quatro rodadas.
 8. **Prove que não estragou o jogo:** perigos e avisos continuam legíveis, os quadros por segundo se mantêm no celular e a simulação dá o mesmo resultado.

@@ -83,6 +83,10 @@ Ele mede por quanto tempo aparecem textos, setas e avisos, e corta até sobrar u
 Você diz: *"ainda parece feito de blocos"*.\
 Você aprova uma imagem de como deve ficar, e o jogo é comparado com ela, foto a foto, até chegar perto.
 
+**`/pulpo-games:ferramentas-de-criacao`: achar a ferramenta para o que falta**\
+Você diz: *"preciso de uma música, que programa eu uso?"*.\
+Ele escolhe entre 14 projetos abertos de modelo 3D, animação, música, voz, teste e trailer. Confere se roda no seu computador e se a licença deixa publicar, e só instala com o seu ok. Nenhum deles vem no plugin.
+
 **`/pulpo-games:doze-tecnicas`: não esquecer nada no visual**\
 Você diz: *"melhora a luz e a água"*.\
 São 12 técnicas que todo jogo 3D do estúdio recebe, cada uma com versão leve para celular fraco. A que fica de fora precisa de motivo.
