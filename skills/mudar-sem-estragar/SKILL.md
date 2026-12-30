@@ -1,5 +1,5 @@
 ---
-name: mudar
+name: mudar-sem-estragar
 description: Muda um jogo que já agrada sem estragar o que o dono gostou, com lista do que não se mexe, painel de ajuste, ponto de volta e conferência curta. Use quando pedirem uma mudança depois de jogar ("deixa mais rápido", "põe mais inimigo", "tira isso"), quando quiserem ajustar números na mão ou quando disserem "volta como estava".
 ---
 

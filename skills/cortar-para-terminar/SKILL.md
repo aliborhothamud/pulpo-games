@@ -1,5 +1,5 @@
 ---
-name: cortar
+name: cortar-para-terminar
 description: Ajuda a terminar um jogo, propondo o que cortar, o que só precisa de polimento e a data em que não entra mais novidade. Use quando perguntarem "o que falta para acabar", "o que eu corto", "como termino isso", ou quando a lista de ideias crescer mais que o jogo.
 ---
 

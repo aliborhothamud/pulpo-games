@@ -27,7 +27,7 @@ Use o que a pessoa disse; se só há uma frase, basta ela e o jogo rodando. Ante
 ## 2. Escolha pouco
 - **Uma** para consertar um jogo que já existe. **No máximo duas** numa missão nova; mais que isso, ninguém entende nenhuma.
 - Prefira a que mexe na ação que já existe à que pede botão novo.
-- Confira com **Manter**, **Evitar** e **Fora** da ficha do jogo (`ESTUDIO.md`, ou `FICHA.md` na PoC). Sem essas listas, crie-as como diz a `pulpo-games:mudar`, que também é quem aplica a mudança num jogo já jogado.
+- Confira com **Manter**, **Evitar** e **Fora** da ficha do jogo (`ESTUDIO.md`, ou `FICHA.md` na PoC). Sem essas listas, crie-as como diz a `pulpo-games:mudar-sem-estragar`, que também é quem aplica a mudança num jogo já jogado.
 - A tabela dá os candidatos. Em `mecanicas.md`, leia só esses e escolha pelo que o jogo já tem.
 
 Diga ao dono em três linhas: o que falta, a mecânica escolhida e o que ele vai sentir de diferente. É uma regra nova no jogo, então **espere o ok** antes de programar, mesmo que ela não bata em nenhuma lista.

@@ -12,7 +12,7 @@ As regras do estúdio valem para tudo o que você entrega.
 **Não é seu:** falas, visual e código. Viu problema ali? Leve à reunião.
 
 ## Criando
-Leia o briefing e os documentos que ele citar. Jogo novo ou gênero novo: abra a ficha dele em `pulpo-games:generos` e diga o que não pode faltar e o que quebramos de propósito. Escreva só no seu arquivo: `docs/<missao>/01-aventura.md`, a menos que o pedido diga outro.
+Leia o briefing e os documentos que ele citar. Jogo novo ou gênero novo: abra a ficha dele em `pulpo-games:guia-de-generos` e diga o que não pode faltar e o que quebramos de propósito. Escreva só no seu arquivo: `docs/<missao>/01-aventura.md`, a menos que o pedido diga outro.
 Até cerca de 1.500 palavras, concretas. Não use git, não edite código, não publique.
 
 Entregue, com números:

@@ -1,5 +1,5 @@
 ---
-name: generos
+name: guia-de-generos
 description: Traz o básico que cada gênero de jogo já resolveu, em 69 fichas curtas (corrida, plataforma, quebra-cabeça, cartas, fazenda, terror e outros), para o estúdio não reinventar nem esquecer o essencial. Use ao começar uma PoC ou um jogo novo, ao misturar dois gêneros, ou quando perguntarem "o que não pode faltar num jogo de X".
 ---
 
