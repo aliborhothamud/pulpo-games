@@ -9,6 +9,7 @@ Leia antes a skill `pulpo-games:regras-do-estudio`. Onde ela pede roteiro aprova
 A PoC responde a **uma pergunta: a ação é gostosa?** Ela não é o começo do jogo pronto; pode ir para o lixo sem dó.
 
 ## 1. Conversa
+Abra antes a ficha do gênero em `pulpo-games:generos`: ela lembra o que quem gosta daquilo já espera.
 Devolva a ideia em **dois ou três jeitos de jogar**, uma linha cada, diferentes na ação e não no enfeite. Diga qual prefere e por quê. O dono escolhe ou mistura.
 Pergunte no máximo mais uma coisa, e só se a resposta mudar o que será construído. História, personagem e lista de missões ficam para depois.
 
@@ -36,7 +37,7 @@ Formas simples **com cor e luz certas**, não tudo cinza. Desenho feito em códi
 3. **Refaça as medidas do cenário depois do primeiro teste:** largura da passagem, distância entre marcos, altura da queda. Isso é esperado, não é retrabalho, e costuma ser o que mais melhora a PoC.
 4. Som simples do movimento e do acerto, feito em código.
 
-Funciona com dedo e com teclado, e mostra os controles por poucos segundos. Números do movimento num lugar só, com nome, para ajustar rápido. As contas do movimento ficam separadas do desenho, para um jogador simulado poder jogar.
+Funciona com dedo e com teclado, e mostra os controles por poucos segundos. Números do movimento num lugar só, com nome, mínimo e máximo: assim o dono pode mexer neles jogando, pelo painel da `pulpo-games:mudar`. As contas do movimento ficam separadas do desenho, para um jogador simulado poder jogar.
 
 ## 5. Teste antes de mostrar
 1. Jogadores simulados: um bom chega ao fim; quem fica parado e quem aperta tudo perdem.
@@ -46,9 +47,9 @@ Funciona com dedo e com teclado, e mostra os controles por poucos segundos. Núm
 
 ## 6. O dono joga e decide
 Entregue: como abrir, o que fazer, o que ainda está fraco e o que não foi provado. Não diga que está divertido: isso só gente diz.
-Pergunte **"dá vontade de jogar de novo?"** e grave a resposta com as palavras dele e a data. Três saídas:
+Pergunte **"dá vontade de jogar de novo?"** e grave a resposta com as palavras dele e a data. O que ele disse que gostou entra na lista **Manter** da ficha, com os números que seguram aquilo. Três saídas:
 - **Vira jogo:** siga para `pulpo-games:novo-jogo`, com o movimento aprovado valendo como régua.
-- **Mais uma tentativa:** mude uma coisa só, a que mais atrapalhou. Depois de duas tentativas, recomende outra ideia.
+- **Mais uma tentativa:** mude uma coisa só, a que mais atrapalhou, pela `pulpo-games:mudar`. Depois de duas tentativas, recomende outra ideia.
 - **Lixo:** escreva em uma linha o que se aprendeu. Só apague a pasta se o dono pedir.
 
 ## Não entra na PoC

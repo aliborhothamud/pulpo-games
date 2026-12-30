@@ -39,6 +39,9 @@ O time faz, o diretor revisa, o conselho critica o conjunto, o produtor decide e
 | `/pulpo-games:deixar-bonito` | arte final com imagem-alvo e comparação por foto |
 | `/pulpo-games:doze-tecnicas` | as 12 técnicas visuais que entram em todo jogo, com pedido pronto, ficha e versão leve |
 | `/pulpo-games:revisao` | conferir antes de mostrar ou publicar |
+| `/pulpo-games:generos` | 69 fichas do que cada gênero já resolveu, da corrida à fazenda |
+| `/pulpo-games:mudar` | mudar sem estragar o que você gostou, com painel de ajuste e ponto de volta |
+| `/pulpo-games:cortar` | o que cortar, o que polir e quando parar de pôr novidade |
 | `/pulpo-games:madrugada` | trabalhar enquanto você dorme e deixar uma versão para testar |
 
 `regras-do-estudio` guarda as 21 regras e os modelos de ficha, briefing e plano. Todos os agentes a carregam.
@@ -60,5 +63,7 @@ O motor: base 3D, controles de toque, jogadores simulados e medidores continuam 
 [MIT com Commons Clause](LICENSE): use, mude e distribua de graça, mantendo o aviso de direitos autorais. **Vender não pode:** nem o plugin, nem uma versão modificada, nem um produto ou serviço pago cujo valor venha principalmente dele. O texto que vale é o do arquivo `LICENSE`.
 
 A licença trata do plugin, não dos jogos que você cria com ele.
+
+**De terceiros:** as fichas de `skills/generos/` e partes de `mudar` e `cortar` vêm do [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios), de Donchitos. Elas continuam só na licença MIT dele, em `licencas/claude-code-game-studios-MIT.txt`.
 
 A licença não cobre a marca: o nome Pulpo, o polvo, a *Capivara do Djanho* e os seus personagens, imagens e vídeos continuam reservados.
