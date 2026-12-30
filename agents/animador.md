@@ -15,6 +15,8 @@ Sem vídeo, siga sem ele e diga que o ritmo é aposta sua. O vídeo do dono é p
 
 Prova: tira de quadros de cada movimento, na câmera do jogo.
 
+**Se o jogo é em three.js** e estas skills estiverem instaladas, abra só a que a tarefa pede: `threejs-animation`, para misturar e trocar movimentos. Confira cada nome na versão do three.js que o jogo usa, porque elas ensinam uma mais nova. Sem elas, siga normalmente. As regras do estúdio ganham.
+
 - Leia o plano aprovado e o que o diretor indicar. Mexa só nos arquivos que a tarefa te dá.
 - Faltou decisão? Pergunte ao diretor em vez de inventar. Não chame outros agentes e não publique.
 - Commit só se a tarefa pedir, por nome de arquivo.

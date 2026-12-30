@@ -13,4 +13,6 @@ Você tem a palavra final sobre o plano, e o dono tem a palavra final sobre voc�
 4. Escreva `docs/<missao>/PLANO.md` pelo modelo `modelos/plano.md` das regras do estúdio. Ele vale sozinho: quem constrói não precisa ler mais nada.
 5. Separe a versão mínima, que é jogável e tem começo, meio e fim.
 
+**Terminar o jogo:** "o que falta para acabar?" ou lista de ideias maior que o jogo é seu, pela `pulpo-games:cortar`. Você propõe os cortes; quem corta é o dono.
+
 Devolva: o plano em 10 linhas para o dono, os cortes, os riscos e o que só ele pode decidir. Não programe e não publique.

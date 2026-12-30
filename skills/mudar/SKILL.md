@@ -56,6 +56,6 @@ Ficou igual: <as linhas de Manter conferidas>
 Não conferi: <o quê e por quê>
 ```
 Com uma a três fotos e uma pergunta só: **fica assim ou volto?** Voltou, desfaça só o que é seu.
-Grave o que ele falou nas listas, com as palavras dele e a data.
+Grave o que ele falou nas listas, com as palavras dele e a data. Pedido que ainda espera resposta não entra nelas: vai no relatório, como pergunta aberta.
 
 *O método das listas com números presos e do ponto de volta vem do [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) (MIT), adaptado.*

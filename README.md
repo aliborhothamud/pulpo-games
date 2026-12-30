@@ -56,6 +56,9 @@ claude --agent pulpo-games:maestro
 ```
 Abra o último comando dentro da pasta do seu jogo, mesmo vazia, e diga o que quer criar. Para receber versão nova: `claude plugin marketplace update pulpo-games` e `claude plugin update pulpo-games@pulpo-games`.
 
+## Opcional: ajuda para three.js
+Se o seu jogo usa three.js, os especialistas aproveitam as [threejs-skills](https://github.com/CloudAI-X/threejs-skills), de CloudAI-X (MIT), quando você as tem instaladas. Elas não vêm no plugin, e tudo funciona sem elas.
+
 ## O que ainda não tem
 O motor: base 3D, controles de toque, jogadores simulados e medidores continuam no repo da Capivara. Até saírem de lá, o plugin ensina a criar essas peças, mas não as entrega prontas.
 
