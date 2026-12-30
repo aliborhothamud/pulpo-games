@@ -33,7 +33,7 @@ Não bateu em nada? Faça direto, sem perguntar.
 
 ## 4. Faça
 - Ajuste de sensação mexe nos **números com nome**, nunca em número solto no meio do código.
-- **"Está fácil" ou "tudo igual"** não se resolve só com número: acrescente uma regra que aperta ou dá escolha, e depois ajuste. Vale a `pulpo-games:dificuldade`.
+- **"Está fácil" ou "tudo igual"** não se resolve só com número: acrescente uma regra que aperta ou dá escolha, e depois ajuste. Vale a `pulpo-games:dificuldade`; para escolher a regra, a `pulpo-games:mecanicas-de-diversao`.
 - Mude o que ele pediu. Ideia maior sua vira uma linha no fim, não uma surpresa no jogo.
 
 ### Painel de ajuste, quando ele quiser mexer com a própria mão

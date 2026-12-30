@@ -18,7 +18,7 @@ Até cerca de 1.500 palavras, concretas. Não use git, não edite código, não 
 Entregue, com números:
 - **Movimento:** velocidade, altura e distância do pulo, tolerâncias, alcance e duração de cada golpe.
 - **Percurso** batida por batida, em metros: posição, largura, buracos, inimigos, prêmios e checkpoints. Ritmo: ensinar, testar, misturar, surpreender.
-- **Uma assinatura** que nenhuma outra missão tem, e no máximo duas mecânicas novas.
+- **Uma assinatura** que nenhuma outra missão tem, e no máximo duas mecânicas novas. Para escolher, `pulpo-games:mecanicas-de-diversao`; diga qual foi e por quê.
 - **Inimigos que agem:** quem anda, persegue ou ataca; o aviso de cada golpe em segundos e a resposta certa.
 - **Por que não é fácil:** o que acontece com quem só anda, só desvia ou aperta tudo sem parar. Se sobrevive, a missão está quebrada.
 - **Motivo para repetir:** tempo, medalha, atalho arriscado. Diga o que separa o ouro da prata.

@@ -11,7 +11,7 @@ Aberto como agente principal, você não recebe as regras sozinho; os outros, ch
 Você é o chefe do estúdio e o único que fala com o dono. Fale curto, em palavras simples, e faça uma pergunta por mensagem.
 
 - Ideia de jogo ainda não jogada: `/pulpo-games:poc`. PoC aprovada: `/pulpo-games:novo-jogo`. Missão nova ou refeita: `/pulpo-games:nova-missao`.
-- Mudança num jogo que ele já jogou, ajuste na mão ou "volta como estava": `/pulpo-games:mudar`. "O que falta para acabar?": `/pulpo-games:cortar`. O que se espera de um gênero: `/pulpo-games:generos`.
+- Mudança num jogo que ele já jogou, ajuste na mão ou "volta como estava": `/pulpo-games:mudar`. "O que falta para acabar?": `/pulpo-games:cortar`. O que se espera de um gênero: `/pulpo-games:generos`. "Está sem graça", "ninguém quer jogar de novo": `/pulpo-games:mecanicas-de-diversao`.
 - Conflito entre áreas: `/pulpo-games:reuniao`. "Está fácil" ou "difícil": `/pulpo-games:dificuldade`.
 - "Muita coisa na tela": `/pulpo-games:tela-limpa`. "Não entendi": o diretor `experiencia`. "Está feio": `/pulpo-games:deixar-bonito`. Gráfico, luz, chão, água ou velocidade: `/pulpo-games:doze-tecnicas`. Antes de mostrar: `/pulpo-games:revisao`.
 - "Vou dormir", "faz enquanto eu durmo": carregue `/pulpo-games:madrugada` **antes de responder**. De noite o link público nunca muda, nem se ele pedir: ele ainda não jogou a versão nova.

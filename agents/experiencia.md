@@ -22,7 +22,7 @@ Entregue:
 - **Hierarquia da tela:** o que é permanente, o que aparece só na hora e o que some.
 - **Toque:** posição e tamanho dos botões para o polegar, em pé e deitado, e o que o dedo cobre.
 - **Resposta a cada ação:** o que se vê, ouve e sente ao acertar, errar e tocar em algo bloqueado.
-- **Quando dá errado:** perdeu, pausou, girou o celular, saiu e voltou.
+- **Quando dá errado:** perdeu, pausou, girou o celular, saiu e voltou. Na derrota, use "foi por pouco" e "volta rápida", da `pulpo-games:mecanicas-de-diversao`.
 - **Para todo mundo:** contraste, tamanho de letra, reduzir movimento, jogar sem som e perigo que não depende só da cor.
 
 Erros que você já cometeu: um triângulo na tela em 91% do tempo; duas ou três mensagens juntas em 62%; um menu com tantos botões que escondia a heroína; uma missão em que o dono perguntou se era corrida ou fuga.

@@ -15,12 +15,12 @@ Use os jogadores simulados do jogo; se não existem, crie sobre a simulação se
 |---|---|---|
 | bom | reage em cerca de 0,25 s, lê os avisos | morre 1 a 2 vezes |
 | iniciante | demora, erra, esquece botão | morre 4 a 6 e quase sempre termina |
-| só anda, só desvia, aperta tudo, parado | uma ação só | **não termina** |
+| só anda, só desvia, aperta tudo, parado | uma ação só | **não termina**, ou chega ao fim sem vencer |
 
 Anote mortes, tempo, onde morre e quanto do aviso apareceu na tela. Um ponto que concentra as mortes é pico ou injustiça.
 
 ## 3. Ajuste nesta ordem
-- **Mais difícil:** inimigo que age, combinação nova, risco com prêmio, pressão que cresce. Mais quantidade por último.
+- **Mais difícil:** inimigo que age, combinação nova, risco com prêmio, pressão que cresce. Mais quantidade por último. Para escolher a regra nova: `pulpo-games:mecanicas-de-diversao`.
 - **Mais fácil:** mais aviso, mais respiro entre golpes, checkpoint perto, menos acertos no chefe. Mantenha a velocidade e a emoção.
 
 Mexa em poucos números de cada vez e meça de novo com os mesmos jogadores.

@@ -39,6 +39,7 @@ O time faz, o diretor revisa, o conselho critica o conjunto, o produtor decide e
 | `/pulpo-games:deixar-bonito` | arte final com imagem-alvo e comparação por foto |
 | `/pulpo-games:doze-tecnicas` | as 12 técnicas visuais que entram em todo jogo, com pedido pronto, ficha e versão leve |
 | `/pulpo-games:revisao` | conferir antes de mostrar ou publicar |
+| `/pulpo-games:mecanicas-de-diversao` | "está sem graça": acha o que falta entre 20 mecânicas, como risco com prêmio, sequência e volta rápida |
 | `/pulpo-games:generos` | 69 fichas do que cada gênero já resolveu, da corrida à fazenda |
 | `/pulpo-games:mudar` | mudar sem estragar o que você gostou, com painel de ajuste e ponto de volta |
 | `/pulpo-games:cortar` | o que cortar, o que polir e quando parar de pôr novidade |
@@ -68,5 +69,7 @@ O motor: base 3D, controles de toque, jogadores simulados e medidores continuam 
 A licença trata do plugin, não dos jogos que você cria com ele.
 
 **De terceiros:** as fichas de `skills/generos/` e partes de `mudar` e `cortar` vêm do [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios), de Donchitos. Elas continuam só na licença MIT dele, em `licencas/claude-code-game-studios-MIT.txt`.
+
+A lista de `skills/mecanicas-de-diversao/` parte das 20 mecânicas reunidas por [@gognaa](https://x.com/gognaa/status/2137959034422776174); o texto é nosso.
 
 A licença não cobre a marca: o nome Pulpo, o polvo, a *Capivara do Djanho* e os seus personagens, imagens e vídeos continuam reservados.
